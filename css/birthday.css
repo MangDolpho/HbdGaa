@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #ac0ae2;
+    font-family: Arial, sans-serif;
+}
+
+.birthday-box {
+    background: #fff;
+    border: 2px solid #e91e63;
+    border-radius: 15px;
+    padding: 40px 50px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.floating-heart {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 2.2rem;
+    animation: floatHeart 2s ease-in-out infinite;
+    background: linear-gradient(135deg, #8B5CF6, #87CEEB);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    user-select: none;
+}
+
+@keyframes floatHeart {
+    0% { transform: translateY(0px) scale(1); }
+    50% { transform: translateY(-10px) scale(1.1); }
+    100% { transform: translateY(0px) scale(1); }
+}
+
+.birthday-box h1 {
+    color: #e91e63;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.birthday-box p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.birthday-box h6 {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    background: #e91e63;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #c2185b;
+}
+
+/* Responsive for phones */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .birthday-box {
+        padding: 30px 20px;
+    }
+
+    .birthday-box h1 {
+        font-size: 1.8rem;
+    }
+
+    .birthday-box p {
+        font-size: 1rem;
+    }
+
+    .floating-heart {
+        top: 5px;
+        right: 12px;
+        font-size: 2rem;
+    }
+
+    button {
+        width: 100%;
+        max-width: 300px;
+        font-size: 1rem;
+        padding: 14px 20px;
+    }
+}
+
